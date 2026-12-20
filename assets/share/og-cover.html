@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-950: #001b33;
+    --navy-900: #012643;
+    --teal-ink: #06707b;
+    --green-ink: #0c7149;
+    --ramp: linear-gradient(115deg, #00578d 0%, #0a8692 46%, #48b44c 100%);
+    --font-display: "Outfit", "Helvetica Neue", sans-serif;
+    --font-body: "Plus Jakarta Sans", "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  .card {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    background: var(--navy-950);
+    font-family: var(--font-body);
+    color: #e8f0f5;
+  }
+  .photo {
+    position: absolute;
+    inset: 0;
+    background: url("../stock/hero-dusk.jpg") 62% 40% / cover no-repeat;
+    filter: saturate(0.82) contrast(1.06) brightness(0.86);
+  }
+  /* same scrim + facet language as the approved hero */
+  .scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(100deg,
+        rgba(2, 33, 59, 1) 0%,
+        rgba(2, 38, 66, 0.95) 16%,
+        rgba(2, 40, 69, 0.78) 30%,
+        rgba(3, 45, 76, 0.48) 46%,
+        rgba(4, 57, 91, 0.16) 62%,
+        rgba(4, 62, 98, 0) 78%),
+      linear-gradient(to top, rgba(0, 20, 38, 0.9) 0%, rgba(0, 20, 38, 0) 42%);
+  }
+  .facet {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-end: 0;
+    width: 250px;
+    height: 270px;
+    background: linear-gradient(212deg, rgba(26, 124, 126, 0.95) 0%, rgba(54, 150, 138, 0.55) 62%, rgba(54, 150, 138, 0) 100%);
+    clip-path: polygon(70% 0, 100% 0, 100% 46%);
+  }
+  .rule {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    width: 320px;
+    height: 5px;
+    background: var(--ramp);
+  }
+  .content {
+    position: absolute;
+    inset-block-start: 74px;
+    inset-inline-start: 74px;
+    inset-inline-end: 74px;
+    inset-block-end: 66px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .logo { height: 76px; width: auto; }
+  .body { max-width: 690px; }
+  .eyebrow {
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #48b44c;
+    margin-block-end: 18px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: 66px;
+    font-weight: 800;
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    text-wrap: balance;
+  }
+  .caps {
+    margin-block-start: 20px;
+    font-size: 21px;
+    line-height: 1.5;
+    color: #c9dae6;
+    max-width: 60ch;
+  }
+  .facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 26px;
+    padding-block-start: 20px;
+    border-block-start: 1px solid rgba(255, 255, 255, 0.2);
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    color: #a9bccb;
+  }
+  .facts b { color: #e8f0f5; font-weight: 600; }
+  .facts span + span { border-inline-start: 1px solid rgba(255, 255, 255, 0.2); padding-inline-start: 26px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="photo"></div>
+    <div class="scrim"></div>
+    <div class="facet"></div>
+    <div class="rule"></div>
+    <div class="content">
+      <img class="logo" src="../brand/logo-compact-reverse.png" alt="Zaymar Iconic">
+      <div class="body">
+        <p class="eyebrow">Saudi Arabia · Est. Dammam</p>
+        <h1>Industrial &amp; Mechanical Services, Executed to Code</h1>
+        <p class="caps">Hydro torquing &amp; tensioning · Cold cutting &amp; flange facing · Tank construction · Shutdown &amp; turnaround · Certified technical manpower</p>
+      </div>
+      <div class="facts">
+        <span>Base <b>Dammam, Eastern Province</b></span>
+        <span>CR <b>7053155706</b></span>
+        <span>Response <b>24/7 shutdown windows</b></span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
