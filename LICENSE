@@ -1,0 +1,123 @@
+Copyright (c) 2026 Abdul Aziz (GitHub: userisaziz). All rights reserved.
+
+NOTICE: THIS IS NOT OPEN-SOURCE SOFTWARE. NOTHING IN THIS REPOSITORY IS
+LICENSED FOR REUSE. NO RIGHTS ARE GRANTED, IMPLIED, OR WAIVED EXCEPT THE
+VIEWING RIGHTS DESCRIBED IN SECTION 5.
+
+
+1. WHAT IS PROTECTED
+
+All material in this repository, including:
+
+  a. the source code (HTML, CSS, JavaScript);
+  b. the design system: colour tokens, typographic scale and pairings, spacing
+     rhythm, grid and layout geometry, border radii, shadows, breakpoints,
+     container queries, and all motion timing and easing;
+  c. the composition of the above: how sections, components, navigation,
+     cards, bands, and pages are arranged and sequenced;
+  d. all imagery, brand artwork, screenshots, and documentation, except the
+     third-party items listed in Section 7;
+  e. the overall look and feel and trade dress of the site as a whole.
+
+
+2. NO LICENSE
+
+You receive no licence to use, copy, modify, distribute, perform, display,
+sublicense, sell, or derive works from any of the above. Making this
+repository publicly readable does not grant any permission beyond Section 5.
+
+
+3. EXPRESSLY PROHIBITED
+
+Without the prior written permission of the copyright holder, you may not:
+
+  a. copy, reproduce, republish, upload, publish, transmit, scrape, screen
+     record, or extract any part of this repository or the site it describes;
+  b. modify, adapt, translate, reformat, or port it to another framework,
+     CMS, page builder, static-site generator, or platform;
+  c. build, publish, commission, or market a website that copies it or is
+     substantially similar to it, as defined in Section 4;
+  d. use it as a template, mock-up, benchmark, pitch deck, portfolio piece,
+     client sample, design-system reference, or competitive alternative;
+  e. reuse its design tokens, type pairings, colour system, spacing rhythm,
+     iconography, copy, imagery, or any distinctive combination of them;
+  f. imitate or approximate its look and feel for a business in the same or a
+     related sector, including industrial, mechanical, torquing, machining,
+     contracting, or oil-and-gas services;
+  g. remove, obscure, or alter any copyright, licence, attribution, or
+     identifying notice, in code, in file headers, or in rendered output;
+  h. use it, or any part of it, to train or evaluate machine-learning,
+     design-generation, or code-generation models;
+  i. mirror, archive, fork for redistribution, or offer it or any part of it
+     as a download, template, theme, or service;
+  j. use the name, logo, marks, or content of Zaymar Iconic Company, which
+     belong to their owner (see Section 7).
+
+
+4. "SUBSTANTIALLY SIMILAR"
+
+A work is substantially similar if an ordinary observer would recognise the
+protected design in it, judged on the total composition rather than isolated
+elements. This includes works that reproduce the arrangement, proportions,
+visual hierarchy, styling, motion, or section sequencing while changing text,
+colours, images, or the underlying markup or framework. Renaming classes,
+rewriting code, restyling, or rebuilding the same design in another stack does
+not avoid this section.
+
+
+5. PERMITTED
+
+  a. reading and browsing the repository through GitHub, as GitHub's own terms
+     allow;
+  b. linking to this repository or to the live site;
+  c. brief quotation with attribution and a link back, for the sole purposes
+     of review, criticism, or commentary;
+  d. use by Zaymar Iconic Company of the delivered site, under the separate
+     agreement between that company and the copyright holder. Nothing here
+     limits that client's own rights in their brand and content.
+
+
+6. ENFORCEMENT
+
+Permission requests: https://github.com/userisaziz
+
+Unlicensed use is a copyright infringement and, where the trade dress or a
+mark is imitated in a way likely to cause confusion, unfair competition. The
+holder may pursue takedown notices (including DMCA), platform reports, and
+legal relief, without limiting any other available remedy.
+
+
+7. THIRD-PARTY AND CLIENT MATERIAL
+
+This repository is an archive of a commissioned design deliverable. Some
+material inside it is not owned by the copyright holder and is not re-licensed
+by this document:
+
+  a. stock photography identified in assets/stock/credits.json remains under
+     the Pexels License or the Pixabay Content License held by its own
+     authors;
+  b. webfonts loaded from Google Fonts remain under their respective licences;
+  c. brand artwork, company photography, and site copy belonging to
+     Zaymar Iconic Company remain the property of that company and are
+     reproduced here as part of the deliverable.
+
+Sections 3 and 4 still apply to the selection, arrangement, styling, and code
+that surround those items.
+
+
+8. NO WARRANTY
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT. IN NO EVENT WILL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+DAMAGES ARISING FROM THIS MATERIAL OR YOUR USE OF IT.
+
+
+9. GOVERNING LAW
+
+This notice is governed by the law of the copyright holder's place of
+residence, without regard to conflict-of-law rules. Any dispute is subject to
+the exclusive jurisdiction of the competent courts there. Sections 3 and 4
+survive any termination of any permission granted under Section 5.
+
+Last updated: 2026-12-28

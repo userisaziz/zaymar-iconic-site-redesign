@@ -1,3 +1,5 @@
+/* Copyright (c) 2026 Abdul Aziz. All rights reserved. Not open source.
+   No copying, reuse, or substantially similar derivation: see LICENSE. */
 (function () {
   "use strict";
 

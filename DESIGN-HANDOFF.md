@@ -2,6 +2,9 @@
 
 This archive is the source of truth for turning the design into production code. Start from `index.html`, then preserve the visual system, responsive behavior, and interactions found in the exported files.
 
+## License and permitted use
+This archive is proprietary, not open source. Copyright (c) 2026 Abdul Aziz; all rights reserved. See `LICENSE`. Everything here — code, design tokens, layout, styling, motion, imagery, and the overall look and feel — is protected, and no reuse is licensed. Building a production site from this export is authorized only under the commissioning agreement for Zaymar Iconic Company. Do not use this archive, or anything derived from it, as a template, reference, benchmark, portfolio piece, or basis for a similar site for any other business, and do not use it to train generative models.
+
 ## Implementation target
 - Build production UI from the exported design, not a loose reinterpretation.
 - Preserve typography scale, spacing rhythm, color tokens, border radii, shadows, motion timing, and component states.
