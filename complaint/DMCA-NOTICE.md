@@ -27,7 +27,7 @@ The repository history is timestamped to the creation metadata of each file (`as
 
 ## 3. Identification of the infringing material
 
-- **URL:** https://zaymariconic.com/
+- **URLs:** https://zaymariconic.com/ and https://www.zaymariconic.com/ (both serve a page with the identical SHA-256, 1,920,093 bytes).
 - **What is infringing there:** the inline `<style>` block (92,615 bytes) and the HTML markup of the page.
 - **Basis of the claim (measured, not asserted):**
   - 1,592 of my 1,594 non-blank stylesheet lines (99.9%) appear verbatim in that inline block, including one uninterrupted run of 3,854 consecutive lines.
