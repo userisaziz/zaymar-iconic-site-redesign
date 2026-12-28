@@ -1,5 +1,7 @@
 # Google Search removal — https://reportcontent.google.com/forms/dmca_search
 
+**SUBMITTED on 2026-12-28 by Abdul Aziz.** As of that date this is the only notice filed anywhere: Oracle, Bing and GoDaddy remain unsent drafts and Cloudflare refused the domain. Check the outcome and any reference number at https://reportcontent.google.com/dashboard?product=1, and confirm whether both `https://zaymariconic.com/` and `https://www.zaymariconic.com/` were included — one URL per line, and the second hostname serves an identical copy.
+
 **Pre-filled 2026-12-28** after sign-in (verified as azizadnan370@gmail.com). Filled: First name `Abdul`, Last name `Aziz`, Copyright holder you represent = **Myself**, live-event question = **No**, the full work description, the authorized-example URL (`https://github.com/userisaziz/zaymar-iconic-site-redesign`) and the infringing URL (`https://zaymariconic.com/`). Country was already India.
 
 **Left for you, deliberately:** the "I confirm that I am the copyright holder" box, the three boxes under **Sworn statements** (good-faith, penalty-of-perjury, Lumen acknowledgement), the **Signed on this date of** picker, and the **Signature** field. Google requires the signature to match the name fields exactly, so type `Abdul Aziz`.

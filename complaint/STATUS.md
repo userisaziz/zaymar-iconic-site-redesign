@@ -1,12 +1,12 @@
 # Filing status — as of 2026-12-28
 
-**Nothing that can remove the page has been submitted.** Every tab holding a draft is now gone — the in-app browser session reset mid-filing, so the Cloudflare and Bing pages no longer exist. Rebuild from the paste kits rather than from memory. Oracle remains a ready-to-send email. Google's state is unknown. GoDaddy and Cloudflare both rejected their web intake: GoDaddy with a 403, Cloudflare by refusing the domain outright.
+**One notice is out: Google Search only, filed by you on 28 December 2026.** Nothing else has been submitted anywhere. Oracle, Bing and GoDaddy are drafted and waiting; Cloudflare's intake refused the domain outright. **No filing so far removes the page** — Google only delists it from Search.
 
 | # | Channel | State | What it can actually do |
 |---|---|---|---|
 | 1 | **Oracle Cloud** (host) | not sent | **The only one that removes the page.** Email `domain-contact_ww_grp@oracle.com` with [`DMCA-NOTICE.md`](DMCA-NOTICE.md) + attachments. |
 | 2 | **Cloudflare** (DNS) | **rejected by the form itself** — `A URL contains a domain that is not active on Cloudflare: zaymariconic.com`. The tab is gone after a browser reset; nothing was filed. | They only accept content reports for domains actively served through their network. This domain uses their nameservers with an unproxied A record pointing at Oracle, so their copyright intake will not take it. |
-| 3 | **Google Search** | **unverified** — that tab has been closed and the reports dashboard now loads signed-out, so I cannot tell whether it went through. Sign in at https://reportcontent.google.com/dashboard?product=1 and search the URL before assuming anything. | Delists the URL from Google only. |
+| 3 | **Google Search** | **FILED** — submitted by you on 28 December 2026, the only notice sent anywhere. Recorded on your word: this browser session loads the dashboard signed-out, so I could not read the confirmation myself. | Delists the URL from Google only. The page stays live for everyone who has it or finds it another way. |
 | 4 | **GoDaddy** (registrar) | portal send **rejected with HTTP 403** on `POST /api/v1/submit/ipclaims`, then the form reset to blank. Use the email channel instead: [`GODADDY-EMAIL.md`](GODADDY-EMAIL.md) to `copyrightclaims@godaddy.com`. | Their policy does allow more than forwarding — while investigating they may **lock down the domain and redirect the DNS**, which takes the site down even though the content is on Oracle. Discretionary, not owed. |
 | 5 | **Bing** (webmaster) | filled and validated clean, then **lost to the same browser reset**. Rebuild in seconds from [`bing-paste.md`](bing-paste.md); 3 statutory boxes + signature + Submit stay yours. | Delists from Bing and from the indexes Bing supplies — Yahoo, DuckDuckGo, Siri and Spotlight suggestions. [`submit-bing.md`](submit-bing.md) |
 
@@ -31,6 +31,16 @@ No sibling domains found: `zymaar.com`, `zymaar.sa`, `zaymar.com.sa`, `zaymarico
 | **Zaymar Iconic Company itself** | They own the brand and the domain. Their objection to a third party running their site on stolen code will move the operator faster than any form, and only *they* hold trademark rights — which is what a domain complaint requires. |
 | **Saudi Arabia** | The operator and the company are Dammam-based. There are local IP and telecom complaint routes; not researched here, and no portal will be guessed. Say the word and I'll verify the correct authority. |
 | **Counsel** | A demand letter on a lawyer's letterhead produces host action faster than self-filed forms, and is the only path to damages. |
+
+## Google — filed. Three things to check in the dashboard
+
+Sign in at https://reportcontent.google.com/dashboard?product=1 — that is where the status of your request lives.
+
+1. **Did both URLs go in?** One URL per line. If you listed only `https://zaymariconic.com/`, then `https://www.zaymariconic.com/` is still indexable, and it serves a byte-identical copy of the same document (verified 2026-12-28, SHA-256 `ced2ee0c…`, 1,920,093 bytes). File it as a second request if it is missing.
+2. **Note any reference number and the date.** That is what makes a follow-up credible later.
+3. **Watch for a counter-notification.** Google forwards your notice to the site owner, who can respond to it — see [`submit-google-search.md`](submit-google-search.md). Do not expect silence to mean agreement; it means nobody has answered yet.
+
+Understand the ceiling on this route. A Google delisting changes what appears in Google Search. It does not touch the file on the server, does not touch Bing and the indexes Bing supplies to Yahoo, DuckDuckGo, Siri and Spotlight, does not stop the site being shared by WhatsApp or linked from a business card, and does not recover the unpaid development fee. The page measured at 1,920,093 bytes and `Last-Modified: Fri, 25 Dec 2026 14:50:21 GMT` today is the same page that was live before you filed.
 
 ## Evidence frozen — done 2026-12-28
 
