@@ -1,6 +1,10 @@
 # Cloudflare DMCA — https://abuse.cloudflare.com/dmca
 
-**Reality check before you file:** this domain resolves straight to an nginx origin at `84.13.151.89`; there is no `cf-ray` or `cf-cache-status` header, so Cloudflare is providing **DNS only**, not proxying the content. Cloudflare's DMCA intake is built around material served through its network. They can still act on a domain in their system, but expect a narrower response than from the host. File it anyway — it creates a second record — but do not treat it as the takedown.
+**Pre-filled on 2026-12-28** in the in-app browser. Filled: your full name, copyright holder name, email (both fields), title, Country = India, the infringing URL, the full evidence description, and user agent. **Left for you:** Address, City, State/province, Telephone (I do not have them), the § 512(f) checkbox, the digital signature, the Turnstile challenge, and Submit.
+
+**Publishing warning from the form itself:** nearly every field carries the note *"This field may be released by Cloudflare to third parties such as the [Lumen Database](https://lumendatabase.org/)."* Lumen is a public, searchable archive of takedown notices run by the Berkman Klein Center. Once submitted, your name, email, postal address, telephone and this description are permanently public and indexed, and Cloudflare states it forwards the report **in full, unredacted** to the hosting provider and the website owner. That is the normal cost of a DMCA notice — but it is why the text below names only your work and not the intermediary.
+
+**Reality check before you file:** this domain resolves straight to an nginx origin at `84.13.151.89`; there is no `cf-ray` or `cf-cache-status` header, so Cloudflare is providing **DNS only**, not proxying the content. Cloudflare's DMCA intake is built around material served through its network. They can still act on a domain in their system, and the form has "forward my report to the website hosting provider" and "to the website owner" pre-ticked and locked on, which is the useful part — expect a narrower response than from the host. File it anyway; do not treat it as the takedown.
 
 | Form field | What to enter |
 |---|---|

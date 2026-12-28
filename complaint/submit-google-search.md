@@ -1,5 +1,7 @@
 # Google Search removal — https://reportcontent.google.com/forms/dmca_search
 
+**Verified on 2026-12-28:** the form no longer accepts anonymous reports. It loads to a **"Sign in to get started"** gate (Continue with Google, or enter your email). You must sign in as the account you want the notice tied to; the tab is open in the in-app Browser for you to do that, after which the field map below applies.
+
 **What this does:** it asks Google to stop showing that URL in Search results. It does **not** remove the website, and Google does not adjudicate who owns what — it forwards the notice to the webmaster and delists the URL if the notice is complete. Worth filing because the operator's whole point in copying the design is discoverability, and the thread shows they were told their site does not surface for service searches.
 
 | Form field | What to enter |

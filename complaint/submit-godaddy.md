@@ -1,6 +1,12 @@
 # GoDaddy — https://legalportal.godaddy.com/abuse
 
-**What to expect:** GoDaddy is the **registrar** for `zaymariconic.com` (WHOIS shows GoDaddy.com, LLC with Domains By Proxy privacy). Registrars do not host content and generally will not suspend a domain over a copyright claim; their standard response is to forward the notice to the registrant and log it. File it as a documented third notice and to put the account holder on record — not as the takedown.
+**Verified on 2026-12-28 while pre-filling:** the portal loads without a login, but every "Create Report" button is gated behind a GoDaddy SSO sign-in (`sso.godaddy.com/?app=legalportal`) and a reCAPTCHA challenge, so it cannot be completed by automation. GoDaddy's own category text also reads *"Infringement of copyrighted or trademarked content **hosted on GoDaddy's servers**"* — this site is hosted on Oracle Cloud, so that intake is the wrong door for a takedown.
+
+**Use these instead:**
+- GoDaddy's published copyright route: https://www.godaddy.com/legal/agreements/trademark-copyright-infringement — it lists the DMCA submission instructions and the mailing address for the **Copyright Agent, GoDaddy.com, LLC**. Read the address from that page directly; it blocks automated fetching, so it is not reproduced here rather than guessed.
+- The host, which can actually remove the page: [`submit-oracle-host.md`](submit-oracle-host.md).
+
+**What to expect from the registrar:** GoDaddy is the registrar for `zaymariconic.com` (WHOIS shows GoDaddy.com, LLC with Domains By Proxy privacy). Registrars do not host content and generally will not suspend a domain over a copyright claim; their standard response is to forward the notice to the registrant and log it. File it as a documented third notice and to put the account holder on record — not as the takedown.
 
 | Form field | What to enter |
 |---|---|
