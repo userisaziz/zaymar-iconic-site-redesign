@@ -46,7 +46,7 @@ Independent third-party timestamp: the Internet Archive captured https://zaymari
 
 Removal is requested from Bing web index and from the indices Bing supplies to Yahoo, DuckDuckGo and related surfaces, because the infringing expression is the inline stylesheet and markup of that page, not a single image.
 
-A parallel DMCA notice under 17 U.S.C. 512(c)(3)(A) is being served on the host of record, Oracle Cloud (origin 84.13.151.89, abuse mailbox domain-contact_ww_grp@oracle.com), and reports are being filed with the DNS provider and the domain registrar.
+A parallel DMCA notice under 17 U.S.C. 512(c)(3)(A) was served on the host of record, Oracle Cloud, on 28 December 2026 (origin 84.13.151.89, abuse mailbox domain-contact_ww_grp@oracle.com), and a complaint was sent the same day to the domain registrar, GoDaddy. Cloudflare, which serves DNS only for this domain, declined the report because the domain is not active on its network.
 ```
 
 ## Block 3 — paste into "URL(s) you are asking us to remove"

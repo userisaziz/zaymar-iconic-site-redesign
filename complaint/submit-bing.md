@@ -23,7 +23,7 @@
 | Source Page URL / Source Image URL | **not applicable** — those two inputs are hidden and `required=false` while Search Type is `Web`. They appear only for Image reports. |
 | URL(s) you are asking us to remove | `https://zaymariconic.com/`<br>`https://www.zaymariconic.com/` — one per line, 10 maximum. |
 | Bulk Submission | left empty. |
-| Additional information | The Internet Archive capture at `20261228011441`, that its payload decompresses to the same 1,920,093 bytes and SHA-256, that removal is sought from Bing's web index and the surfaces Bing supplies, and that a parallel notice under § 512(c)(3)(A) is being served on Oracle Cloud as host of record. See [`evidence/wayback-2026-12-28.md`](evidence/wayback-2026-12-28.md). |
+| Additional information | The Internet Archive capture at `20261228011441`, that its payload decompresses to the same 1,920,093 bytes and SHA-256, that removal is sought from Bing's web index and the surfaces Bing supplies, and that a parallel notice under § 512(c)(3)(A) was served on Oracle Cloud as host of record on 28 December 2026. **The wording in the lost draft said "is being served" because nothing had gone out yet — Oracle and GoDaddy have both been emailed since, so use the current text in [`bing-paste.md`](bing-paste.md) rather than this row.** See [`evidence/wayback-2026-12-28.md`](evidence/wayback-2026-12-28.md). |
 | Good-faith checkbox | **untouched — yours** |
 | Accuracy / under penalty of perjury checkbox | **untouched — yours** |
 | 17 U.S.C. § 512(f) acknowledgement checkbox | **untouched — yours** |
