@@ -1,5 +1,7 @@
 # Bing — https://www.bing.com/webmaster/contentremovalform/showcontentremovalform
 
+**Update, later the same day:** the filled tab was lost when the in-app browser session reset — the Cloudflare and archive tabs went with it. Nothing was submitted. Rebuild the whole thing in a couple of minutes from [`bing-paste.md`](bing-paste.md); the field map below is what was entered and verified.
+
 **Pre-filled 2026-12-28** in the in-app browser, no sign-in required. Field order below is the form's own order. Validation is clean: `aria-invalid` is unset on every control and no error text is rendered.
 
 **Left for you, deliberately:** the three statutory checkboxes, the **Signature** field, and **Submit**. Same rule as the other portals — those are your declarations under penalty of perjury and I will not make them for you.

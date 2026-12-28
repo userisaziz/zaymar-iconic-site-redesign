@@ -20,3 +20,15 @@
 | Anything else the agent should know | I do not claim the site owner's trademarks, brand artwork, business registration details, or Pexels/Pixabay stock photography. My claim is limited to my stylesheet and markup. The origin server is Oracle Cloud at `84.13.151.89`; a parallel notice has been sent there. |
 | Good-faith / perjury statements | Tick both. They are statutory under 17 U.S.C. § 512(f) — misrepresentation is actionable, which is why the claim above is scoped and numeric. |
 | Electronic signature | Abdul Aziz |
+
+## Outcome 2026-12-28 — the form refused the domain
+
+The DNS-only caveat above turned out to be fatal, not merely narrowing. On submission the form returned:
+
+> A URL contains a domain that is not active on Cloudflare: zaymariconic.com
+
+That is a check against their own network, so completing the address fields and the signature changes nothing. The "forward my report to the hosting provider and to the website owner" options never came into play because the report was not accepted in the first place.
+
+Their [reporting-abuse](https://www.cloudflare.com/trust-hub/reporting-abuse/) page also closes the fallback I would otherwise suggest: *"Cloudflare is generally unable to process complaints submitted to us by email. If you email us a complaint, you will likely receive an automated response directing you to use the abuse reporting form instead."* Physical mail to their Legal Department is described as causing "significant delays".
+
+**Do not spend more time here.** Send the same notice to Oracle per [`submit-oracle-host.md`](submit-oracle-host.md), which is the host of record and the party that can delete the file.

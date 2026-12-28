@@ -56,3 +56,17 @@ Paste the whole notice from [`godaddy-paste.txt`](godaddy-paste.txt) — it is p
 | Send Report | **yours** |
 
 If it 403s again from your own browser, stop. GoDaddy hosts nothing here, so this route was only ever a logged, forwarded notice — and the send that actually removes the page is the email in [`submit-oracle-host.md`](submit-oracle-host.md).
+
+## Use the email channel instead — and note that I under-called registrar powers
+
+Their [Trademark / Copyright Infringement](https://www.godaddy.com/legal/agreements/trademark-copyright-infringement) page (last revised 5/28/2026), section B, names two routes and not the one that failed:
+
+- email to **`copyrightclaims@godaddy.com`**, with the words **"Copyright Claim"** in the subject line — full ready-to-send draft in [`GODADDY-EMAIL.md`](GODADDY-EMAIL.md)
+- a web form at **`https://supportcenter.godaddy.com/ipclaims`** — a different portal from `legalportal.godaddy.com/abuse/ipclaims`
+- postal: `Copyright Agent, GoDaddy, 100 S. Mill Ave, Tempe, AZ 85281 USA`
+
+The same section says something the line above ("only ever a logged, forwarded notice") got wrong. Quoted from that page:
+
+> "While GoDaddy is investigating the claim, GoDaddy, at its sole discretion and without any legal obligation to do so, may notify the alleged infringer it will **lock down the domain name(s), redirect the DNS**, and/or if it is solely stored on a GoDaddy server, temporarily remove or deny access to the allegedly infringing material."
+
+Domain lockdown or DNS redirection takes the site offline for visitors even though the files sit on Oracle's servers, because visitors never reach the origin. That is real leverage, granted entirely at their discretion and with no obligation attached — so it is worth asking for in their own words, which section 7(c) of the draft does.
