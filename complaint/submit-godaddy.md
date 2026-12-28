@@ -26,3 +26,33 @@ So submitting here is a record-keeping step at best. If you want GoDaddy to act 
 | Signature | Abdul Aziz |
 
 **Ask for a case/reference number and keep it.** If Oracle and Cloudflare both stall, the reference numbers are what make a follow-up from a lawyer or a small-claims filing credible.
+
+---
+
+## Later on 2026-12-28 — the send failed, then the form reset
+
+The submit attempt returned **HTTP 403** from `POST /api/v1/submit/ipclaims` with an HTML body, which the app fed to `JSON.parse` — that is the `Unexpected token '<', "<html> <h"... is not valid JSON` message on screen. It was not a field error: every required field was populated, the certification was ticked, the signature present, and a reCAPTCHA token issued.
+
+A later read of the same tab shows the form **blank again** — Domain, names, address, City, State, Phone, Email, Description all empty, Country back to "Select one", certification unchecked. So the earlier note here ("draft is still intact in the tab") is no longer true. Something re-mounted the form after the failed send. Do not assume anything is still on that page.
+
+## Refill order
+
+Paste the whole notice from [`godaddy-paste.txt`](godaddy-paste.txt) — it is plain text, one block, nothing to strip. It now also carries the Internet Archive corroboration paragraph, which the version you first pasted did not have, and says a parallel notice **is being served** on Oracle rather than *has been* — nothing has been sent yet, and this text goes under a certification.
+
+| Field | Value |
+|---|---|
+| Complaint type | Copyright (DMCA) — not Hosting |
+| Domain | `zaymariconic.com` |
+| First / Last name | `Abdul` / `Aziz` |
+| Name of copyright owner | leave blank — it is you |
+| Company name | leave blank |
+| Street / City / State / Country | retype what you used; Country `India`. I am deliberately not storing the street line in this public repository. |
+| Phone | retype |
+| Email | `azizadnan370@gmail.com` |
+| Description of issue | paste `godaddy-paste.txt` |
+| Certification checkbox | **yours** |
+| Digital Signature | **yours** — `Abdul Aziz` |
+| reCAPTCHA | **yours** — it re-issues a fresh challenge after a reset |
+| Send Report | **yours** |
+
+If it 403s again from your own browser, stop. GoDaddy hosts nothing here, so this route was only ever a logged, forwarded notice — and the send that actually removes the page is the email in [`submit-oracle-host.md`](submit-oracle-host.md).

@@ -7,7 +7,7 @@
 | 1 | **Oracle Cloud** (host) | not sent | **The only one that removes the page.** Email `domain-contact_ww_grp@oracle.com` with [`DMCA-NOTICE.md`](DMCA-NOTICE.md) + attachments. |
 | 2 | **Cloudflare** (DNS) | filled; box ticked by you; signature + Turnstile + Submit pending | Forwards the report in full to the host and the site owner; may publish to Lumen. |
 | 3 | **Google Search** | **unverified** — that tab has been closed and the reports dashboard now loads signed-out, so I cannot tell whether it went through. Sign in at https://reportcontent.google.com/dashboard?product=1 and search the URL before assuming anything. | Delists the URL from Google only. |
-| 4 | **GoDaddy** (registrar) | you filled address/state/city/phone, ticked certification, signed, and pressed Send Report → **rejected with HTTP 403** on `POST /api/v1/submit/ipclaims`. Draft is still intact on the page. | Their own form says it cannot process a claim against a site not hosted by GoDaddy. Expect a decline even on success. |
+| 4 | **GoDaddy** (registrar) | you filled address/state/city/phone, ticked certification, signed, and pressed Send Report → **rejected with HTTP 403** on `POST /api/v1/submit/ipclaims`. The form has since reset to blank — refill from [`godaddy-paste.txt`](godaddy-paste.txt). | Their own form says it cannot process a claim against a site not hosted by GoDaddy. Expect a decline even on success. |
 | 5 | **Bing** (webmaster) | filled, validation clean; 3 statutory boxes + signature + Submit pending | Delists from Bing and from the indexes Bing supplies — Yahoo, DuckDuckGo, Siri and Spotlight suggestions. [`submit-bing.md`](submit-bing.md) |
 
 ## Reported URLs — include both
@@ -40,9 +40,9 @@ Re-checked at the same time, the page is **still live and unchanged**: both host
 
 ## GoDaddy — send failed at their edge
 
-Not a form error on your side. `POST https://legalportal.godaddy.com/api/v1/submit/ipclaims` returned **403** with an HTML body, which the app tried to `JSON.parse` — hence `Unexpected token '<', "<html> <h"... is not valid JSON`. Your draft survived in the tab, every required field populated, certification ticked, signature present, reCAPTCHA token issued. Do not reload that tab.
+Not a form error on your side. `POST https://legalportal.godaddy.com/api/v1/submit/ipclaims` returned **403** with an HTML body, which the app tried to `JSON.parse` — hence `Unexpected token '<', "<html> <h"... is not valid JSON`. At the moment of the failure every required field was populated, certification ticked, signature present, reCAPTCHA token issued. A later read of the same tab showed the form **reset to blank** — so nothing is waiting in that browser any more.
 
-Cause is their bot/WAF layer refusing the automated browser session. I will not work around a block on a legal filing. If you want the registrar record anyway, click Send Report once from your own normal browser profile; if it fails there too, drop the route — GoDaddy hosts nothing here, so the best outcome was always "forwarded to the registrant, logged".
+Cause is their bot/WAF layer refusing the automated browser session. I will not work around a block on a legal filing. To retry from your own normal browser, paste [`godaddy-paste.txt`](godaddy-paste.txt) into the Description box and follow the refill order in [`submit-godaddy.md`](submit-godaddy.md). If it 403s again, drop the route — GoDaddy hosts nothing here, so the best outcome was always "forwarded to the registrant, logged".
 
 ## What is not available
 

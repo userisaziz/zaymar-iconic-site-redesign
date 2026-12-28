@@ -1,0 +1,11 @@
+DMCA takedown notice - unlicensed reproduction of my original front-end source at https://zaymariconic.com/
+
+I am the author of a bespoke website design and its source code, created 20-21 December 2026: a 1,594-line stylesheet implementing a design system (colour tokens, typographic scale, spacing rhythm, layout geometry, responsive breakpoints, motion timing and my own inline design commentary), the HTML document structure and class-naming scheme, and a single-file build of the above (zaymar.html, 1,920,093 bytes). It was sent privately on 22 December 2026 as an evaluation demo for a proposed paid engagement. No licence, assignment or permission to publish was granted and no payment was received.
+
+Measured evidence: 1,592 of my 1,594 non-blank stylesheet lines (99.9%) appear verbatim in the inline <style> block served at that domain, including one uninterrupted run of 3,854 consecutive lines; 57 of my private working comments appear verbatim; the <title> and meta description are character-identical to my file; and all 10 base64 images embedded in the page are byte-identical by SHA-256 to my asset files. Page Last-Modified header: Fri, 25 Dec 2026 14:50:21 GMT.
+
+Independent third-party corroboration: the Internet Archive captured the page at https://web.archive.org/web/20261228011441/https://zaymariconic.com/ , Memento-Datetime Mon, 28 Dec 2026 01:14:41 GMT. That capture was the first the Archive ever held for this domain. Its stored payload decompresses to 1,920,093 bytes with SHA-256 ced2ee0c8f99a8b5753bec27474c7bd29378bef45c1df4dbd6d9af886c286b4e, identical to the live page, and it contains my private design comments. Both zaymariconic.com and www.zaymariconic.com serve that identical document.
+
+Original source with creation-dated history and a proprietary all-rights-reserved LICENSE: https://github.com/userisaziz/zaymar-iconic-site-redesign
+
+I understand this intake covers content hosted on GoDaddy services; the origin for this domain is Oracle Cloud at 84.13.151.89 and a parallel notice is being served there (abuse intake domain-contact_ww_grp@oracle.com). Please forward this notice to the registrant of zaymariconic.com and record it against the domain. I do not claim the site operator's or Zaymar Iconic Company's trademarks, logo, brand artwork, business registration details, or any Pexels/Pixabay stock photography.
