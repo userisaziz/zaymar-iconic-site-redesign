@@ -1,10 +1,12 @@
 # GoDaddy — https://legalportal.godaddy.com/abuse
 
-**Verified on 2026-12-28 while pre-filling:** the portal loads without a login, but every "Create Report" button is gated behind a GoDaddy SSO sign-in (`sso.godaddy.com/?app=legalportal`) and a reCAPTCHA challenge, so it cannot be completed by automation. GoDaddy's own category text also reads *"Infringement of copyrighted or trademarked content **hosted on GoDaddy's servers**"* — this site is hosted on Oracle Cloud, so that intake is the wrong door for a takedown.
+**Pre-filled 2026-12-28** at `legalportal.godaddy.com/abuse/ipclaims/copyright`, after you signed in: Domain `zaymariconic.com`, First/Last name, Country `India`, Email, and a full description carrying the measured evidence and a note that the origin is Oracle Cloud. **Left for you:** Street Address, State, City, Phone (all required, none of which I have), the certification checkbox, the Digital Signature field, and Send Report.
 
-**Use these instead:**
-- GoDaddy's published copyright route: https://www.godaddy.com/legal/agreements/trademark-copyright-infringement — it lists the DMCA submission instructions and the mailing address for the **Copyright Agent, GoDaddy.com, LLC**. Read the address from that page directly; it blocks automated fetching, so it is not reproduced here rather than guessed.
-- The host, which can actually remove the page: [`submit-oracle-host.md`](submit-oracle-host.md).
+**Expect a rejection, in their own words**, shown under the Domain field:
+
+> "We are only able to process DMCA copyright claims against websites **hosted by GoDaddy**. This is not the same as a domain being registered at GoDaddy. If the website is not hosted by GoDaddy we will be unable to process a DMCA copyright claim."
+
+So submitting here is a record-keeping step at best. If you want GoDaddy to act on the **domain** rather than the page, the registrar route is the Copyright Agent listed at https://www.godaddy.com/legal/agreements/trademark-copyright-infringement — read the mailing address from that page directly; it blocks automated fetching, so it is not reproduced here rather than guessed.
 
 **What to expect from the registrar:** GoDaddy is the registrar for `zaymariconic.com` (WHOIS shows GoDaddy.com, LLC with Domains By Proxy privacy). Registrars do not host content and generally will not suspend a domain over a copyright claim; their standard response is to forward the notice to the registrant and log it. File it as a documented third notice and to put the account holder on record — not as the takedown.
 

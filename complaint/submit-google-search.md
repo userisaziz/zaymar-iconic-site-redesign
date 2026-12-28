@@ -1,6 +1,10 @@
 # Google Search removal — https://reportcontent.google.com/forms/dmca_search
 
-**Verified on 2026-12-28:** the form no longer accepts anonymous reports. It loads to a **"Sign in to get started"** gate (Continue with Google, or enter your email). You must sign in as the account you want the notice tied to; the tab is open in the in-app Browser for you to do that, after which the field map below applies.
+**Pre-filled 2026-12-28** after sign-in (verified as azizadnan370@gmail.com). Filled: First name `Abdul`, Last name `Aziz`, Copyright holder you represent = **Myself**, live-event question = **No**, the full work description, the authorized-example URL (`https://github.com/userisaziz/zaymar-iconic-site-redesign`) and the infringing URL (`https://zaymariconic.com/`). Country was already India.
+
+**Left for you, deliberately:** the "I confirm that I am the copyright holder" box, the three boxes under **Sworn statements** (good-faith, penalty-of-perjury, Lumen acknowledgement), the **Signed on this date of** picker, and the **Signature** field. Google requires the signature to match the name fields exactly, so type `Abdul Aziz`.
+
+**Note on Lumen here:** unlike Cloudflare, Google says it generally does **not** share your personal data with Lumen, and strips phone/email/address before anything reaches the Transparency Report — but it will still notify the site owner, who can file a counter notice.
 
 **What this does:** it asks Google to stop showing that URL in Search results. It does **not** remove the website, and Google does not adjudicate who owns what — it forwards the notice to the webmaster and delists the URL if the notice is complete. Worth filing because the operator's whole point in copying the design is discoverability, and the thread shows they were told their site does not surface for service searches.
 
