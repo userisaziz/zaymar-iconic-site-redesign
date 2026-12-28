@@ -6,3 +6,5 @@ b9e40235f1494f1f23c8ac4aa83677dbe17283e34476a7160b16edcdec610741  complaint/scre
 9f969f16bcd2d6b1b8af8cf0b1a5235a2fc528174a4b133a4ba00da2d294643f  index.html
 58380c494a6f40ba2a88c0dc125fb1265ec83ed193c62aacc510bd282d39b819  assets/styles.css
 3fcd72dba96efa9b93c9037f8e434401808cfc60e7d32a8abb886d1015635e2f  assets/main.js
+ced2ee0c8f99a8b5753bec27474c7bd29378bef45c1df4dbd6d9af886c286b4e  [remote] https://zaymariconic.com/ and https://www.zaymariconic.com/ as fetched 2026-12-28, 1920093 bytes
+ced2ee0c8f99a8b5753bec27474c7bd29378bef45c1df4dbd6d9af886c286b4e  [remote] Internet Archive capture 20261228011441id_, stored gzip 1345082 bytes, gunzipped to 1920093 bytes

@@ -1,13 +1,14 @@
 # Filing status — as of 2026-12-28
 
-**Nothing has been submitted yet.** All three portals are filled and sitting on their forms, waiting on your signature and Submit.
+**Nothing that can remove the page has been submitted.** Oracle, Cloudflare and Bing are filled and sitting on their forms waiting on your signature and Submit. Google's filing state is unknown. GoDaddy's send failed at their edge.
 
 | # | Channel | State | What it can actually do |
 |---|---|---|---|
 | 1 | **Oracle Cloud** (host) | not sent | **The only one that removes the page.** Email `domain-contact_ww_grp@oracle.com` with [`DMCA-NOTICE.md`](DMCA-NOTICE.md) + attachments. |
 | 2 | **Cloudflare** (DNS) | filled; box ticked by you; signature + Turnstile + Submit pending | Forwards the report in full to the host and the site owner; may publish to Lumen. |
-| 3 | **Google Search** | filled; 3 sworn boxes + date + signature + Submit pending | Delists the URL from Google only. |
-| 4 | **GoDaddy** (registrar) | filled; address/city/state/phone + certification + signature pending | Their own form says it cannot process a claim against a site not hosted by GoDaddy. Expect a decline. |
+| 3 | **Google Search** | **unverified** — that tab has been closed and the reports dashboard now loads signed-out, so I cannot tell whether it went through. Sign in at https://reportcontent.google.com/dashboard?product=1 and search the URL before assuming anything. | Delists the URL from Google only. |
+| 4 | **GoDaddy** (registrar) | you filled address/state/city/phone, ticked certification, signed, and pressed Send Report → **rejected with HTTP 403** on `POST /api/v1/submit/ipclaims`. Draft is still intact on the page. | Their own form says it cannot process a claim against a site not hosted by GoDaddy. Expect a decline even on success. |
+| 5 | **Bing** (webmaster) | filled, validation clean; 3 statutory boxes + signature + Submit pending | Delists from Bing and from the indexes Bing supplies — Yahoo, DuckDuckGo, Siri and Spotlight suggestions. [`submit-bing.md`](submit-bing.md) |
 
 ## Reported URLs — include both
 
@@ -26,12 +27,22 @@ No sibling domains found: `zymaar.com`, `zymaar.sa`, `zaymar.com.sa`, `zaymarico
 
 | Channel | Why it matters |
 |---|---|
-| **Bing / DuckDuckGo** | Google's notice does nothing for Bing's index — and DuckDuckGo, Apple's Siri and Spotlight suggestions, and Yahoo all run on Bing. Largest gap after the host. |
 | **Demand letter to `info@zaymariconic.com`** | The only route to the unpaid 7–10k. A takedown cannot recover money. Fill the placeholders in [`DEMAND-LETTER.md`](DEMAND-LETTER.md) first. |
 | **Zaymar Iconic Company itself** | They own the brand and the domain. Their objection to a third party running their site on stolen code will move the operator faster than any form, and only *they* hold trademark rights — which is what a domain complaint requires. |
-| **Wayback Machine freeze** | Submit the URL to the Internet Archive now so a third party timestamps the copied page before they edit or delete it. Do this before they get the notice. |
 | **Saudi Arabia** | The operator and the company are Dammam-based. There are local IP and telecom complaint routes; not researched here, and no portal will be guessed. Say the word and I'll verify the correct authority. |
 | **Counsel** | A demand letter on a lawyer's letterhead produces host action faster than self-filed forms, and is the only path to damages. |
+
+## Evidence frozen — done 2026-12-28
+
+The Internet Archive now holds its own copy of the infringing page, timestamped `Mon, 28 Dec 2026 01:14:41 GMT`, and it is the first capture that domain ever had. Full detail and verification in [`evidence/wayback-2026-12-28.md`](evidence/wayback-2026-12-28.md).
+
+Re-checked at the same time, the page is **still live and unchanged**: both hostnames return HTTP 200, `server: nginx`, `content-length: 1920093`, `last-modified: Fri, 25 Dec 2026 14:50:21 GMT`, SHA-256 `ced2ee0c…`. A records still point at `84.13.151.89` (Oracle), nameservers at Cloudflare.
+
+## GoDaddy — send failed at their edge
+
+Not a form error on your side. `POST https://legalportal.godaddy.com/api/v1/submit/ipclaims` returned **403** with an HTML body, which the app tried to `JSON.parse` — hence `Unexpected token '<', "<html> <h"... is not valid JSON`. Your draft survived in the tab, every required field populated, certification ticked, signature present, reCAPTCHA token issued. Do not reload that tab.
+
+Cause is their bot/WAF layer refusing the automated browser session. I will not work around a block on a legal filing. If you want the registrar record anyway, click Send Report once from your own normal browser profile; if it fails there too, drop the route — GoDaddy hosts nothing here, so the best outcome was always "forwarded to the registrant, logged".
 
 ## What is not available
 
