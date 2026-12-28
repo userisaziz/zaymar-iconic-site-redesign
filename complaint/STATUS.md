@@ -25,7 +25,7 @@ Verified 2026-12-28: `www` serves a page with the **same SHA-256** as the apex s
 
 The origin IP is **not** independently reportable: `https://84.13.151.89/` returns a 301 to plain HTTP, and `http://84.13.151.89/` serves a 1,753-byte placeholder app shell with none of your code in it. Use the IP only to identify the host (Oracle) in the notice, not as an infringing URL.
 
-No sibling domains found: `zymaar.com`, `zymaar.sa`, `zaymar.com.sa`, `zaymariconic.sa`, `zaymariconic.com.sa` have no A records.
+No sibling domains found: `zymaar.com`, `zymaar.sa`, `zaymar.com.sa`, `zaymariconic.sa`, `zaymariconic.com.sa` have no A records. **`zymaar.com` is worse than unhosted — it is not registered at all** (Verisign RDAP returns HTTP 404, and DNS has no NS, MX or TXT records), so `info@zymaar.com`, which appears in the chat evidence, is an undeliverable address. Do not put it on the demand letter. `info@zaymariconic.com` is real: its MX points at the same Oracle IP, which answers on port 25 with `220 anydo-hostserver.subnet05110854.vcn05110854.oraclevcn.com ESMTP`. Detail in [`submit-india-cybercrime.md`](submit-india-cybercrime.md).
 
 ## Not yet started
 
@@ -34,6 +34,7 @@ No sibling domains found: `zymaar.com`, `zymaar.sa`, `zaymar.com.sa`, `zaymarico
 | **Demand letter to `info@zaymariconic.com`** | The only route to the unpaid 7–10k. A takedown cannot recover money. Fill the placeholders in [`DEMAND-LETTER.md`](DEMAND-LETTER.md) first. |
 | **Zaymar Iconic Company itself** | They own the brand and the domain. Their objection to a third party running their site on stolen code will move the operator faster than any form, and only *they* hold trademark rights — which is what a domain complaint requires. |
 | **Saudi Arabia** | The operator and the company are Dammam-based. There are local IP and telecom complaint routes; not researched here, and no portal will be guessed. Say the word and I'll verify the correct authority. |
+| **India — cybercrime.gov.in** | Drafted and assessed in [`submit-india-cybercrime.md`](submit-india-cybercrime.md). It is an MHA/I4C **police** intake routed to a State/UT cyber cell, not a removal channel, and it needs a valid Indian mobile number to register. Worth filing **only if the intermediary is in India or is an Indian national** — an FIR reaches people, not servers. |
 | **Counsel** | A demand letter on a lawyer's letterhead produces host action faster than self-filed forms, and is the only path to damages. |
 
 ## Google — filed. Three things to check in the dashboard
